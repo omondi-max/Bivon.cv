@@ -1,0 +1,90 @@
+body{
+    margin: o;
+    padding: 0;
+    width: 100%;
+}
+main{
+    margin:0px ;
+    width:100% ;
+    padding: 0px;
+}
+#im1{
+    float: right;
+}
+.navbar {
+    background-color: rgb(44,40,40);
+    font-size: 16px;
+    width: 100%;
+    padding: 20px 30px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar  a{
+    color: aliceblue;
+    text-decoration: none;
+    padding: 25px;
+    text-align: center;
+
+}
+.navbar  a:hover{
+    background-color: black;
+
+}
+.navbar  ul{
+    float: left;
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+header{
+    background-color: gray;
+    border-width: 25pxpx;
+    border-style: none;
+    height: none;
+    padding: 25px;
+    display: flex;
+    border-left: 25px;
+}
+footer{
+    display: flex;
+    background-color: gray;
+    border: none;
+    display: flex;
+    margin: 0; 
+    padding: 30px 10px; 
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+   align-items: center; 
+   flex-direction: column;
+    gap: 12px;
+   text-align: center;
+}
+header{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    gap: 10px;
+}
+.navbar ul{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+.main{
+    flex-direction: column;
+    text-align: center;
+}
+.main img{
+    width: 100px;
+    height: auto;
+    margin-top: 20px;
+}
+h1{
+    font-size: 26px;
+    text-align: center;
+}
+

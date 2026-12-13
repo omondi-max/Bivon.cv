@@ -1,0 +1,10 @@
+#img6{
+    float: left;
+}
+body{
+    background-image: url(nei.jpg );
+    background-position: bottom;
+    background-attachment: fixed;
+    background-size: cover;
+    padding: 40px 20px;
+}
